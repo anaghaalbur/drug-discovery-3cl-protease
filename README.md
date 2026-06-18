@@ -186,15 +186,6 @@ See [METHODOLOGY.md](METHODOLOGY.md) for detailed theory and equations.
 
 ---
 
-## 📖 Learning Resources Included
-
-- **Beginner's Guide** to molecular docking
-- **Code Comments**: Extensive documentation for learning
-- **Jupyter Notebook**: Interactive analysis with explanations
-- **METHODOLOGY.md**: Theory behind drug discovery
-
----
-
 ## 🎯 Potential Extensions
 
 - **Machine Learning**: Train binding affinity prediction models
@@ -203,28 +194,8 @@ See [METHODOLOGY.md](METHODOLOGY.md) for detailed theory and equations.
 - **Free Energy Calculations**: MM-PBSA for refined scoring
 - **Multi-target Screening**: Test against other SARS-CoV-2 proteins
 
----
 
-## ⚠️ Disclaimer
 
-This is an **educational project** for learning computational drug discovery. Results are predictions only and should be validated through:
-- Experimental docking assays
-- Cell-based antiviral assays
-- In vitro enzyme inhibition studies
-- Clinical trials (for real drug development)
-
----
-
-## 🤝 Contributing
-
-Contributions welcome! You can:
-- Add more phytochemicals to the screening
-- Implement additional docking tools
-- Improve visualization
-- Add statistical analysis
-- Create Docker/Conda environment files
-
----
 
 ## 📄 License
 
@@ -234,26 +205,6 @@ MIT License - See LICENSE file for details
 
 ## 👤 Author
 
-**Your Name** | Bioinformatics Master's Student  
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)  
-Email: your.email@university.edu
+Anagha Albur | Bioinformatics Master's Student  
+GitHub: [@anaghaalbur](https://github.com/anaghaalbur)  
 
-### Citation
-
-If you use this project, please cite:
-```
-Author (Year). Virtual Screening of Phytochemicals Against SARS-CoV-2 3CL Protease.
-GitHub repository: https://github.com/YOUR_USERNAME/drug-discovery-3cl-protease
-```
-
----
-
-## 📞 Contact & Support
-
-- **Issues**: Use GitHub Issues for bugs and questions
-- **Discussions**: GitHub Discussions for ideas and feedback
-- **Email**: For collaboration inquiries
-
----
-
-**Last Updated**: June 2026
